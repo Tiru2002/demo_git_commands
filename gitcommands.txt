@@ -1,0 +1,24 @@
+git:
+
+
+1.git init -initialized or reinitialized empty repository
+2.git status -it will disoplay the status of the files /folders in git repository
+3.git add <filename> -it will the file into the csache enviroment so that it cana be commited
+4.git rm--cached <filename> - it will remove the file from staging enviroment
+5.git restore <filename>
+6.git add * - it will move all the file to staging
+7.git rm --cached * -r - it will move files 
+8.git add -A - IT will add all file with sub file into staging
+9.git rm --cached * -f -r  it will forcefully move the file from staging 
+10.git config --list -display all configuration set parameters 
+12.git config user.name "<user name>"
+13.git config user.email "<user email>"
+14.git commit -m "add message"
+15.git log
+17.git diff
+18.git diff <commit_id>
+19.git diff --staged
+19. git show - last two commit version
+20.git reset <commit_id>
+21.git reset <commit_id> --hard 
+22. 
