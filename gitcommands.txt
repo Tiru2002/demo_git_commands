@@ -25,4 +25,5 @@ git:
 
 link to gihub:
 1. git remote -v
-2.git remote origin "<sshlink>"
+2.git remote add origin "<sshlink>"
+3.git push origin master
