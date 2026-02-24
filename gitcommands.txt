@@ -21,4 +21,4 @@ git:
 19. git show - last two commit version
 20.git reset <commit_id>
 21.git reset <commit_id> --hard 
-22. 
+22. thyr
